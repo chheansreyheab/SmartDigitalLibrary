@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Smart Digital Library Application</string>
+    <!--Title-->
+    <string name="first_slide_title">Search Your Book</string>
+    <string name="second_slide_title">Read Your Book</string>
+    <string name="third_slide_title">Buy Book</string>
+    <string name="forth_slide_title">Sale Your Book</string>
+
+    <!--Description-->
+    <string name="first_slide_desc">You can search your book that your book that you want to read, download and buy.</string>
+    <string name="second_slide_desc">You can read books whatever you want to read on this digital library.</string>
+    <string name="third_slide_desc">You can buy books whatever you want to buy on this digital library.</string>
+    <string name="forth_slide_desc">You can sale your own books make sure not copyright to other.</string>
+
+
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="let_get_started">Lets Get Started</string>
+    <string name="title_activity_navigation_drawer">NavigationDrawer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="overview_book1">
+
+Using a variety of theoretical frameworks drawn from the
+social sciences, the contributions in this edited collection
+offer a critical perspective on the dominant paradigms used
+in contemporary financial activities. Through a detailed study
+of the organisation and functioning of financial
+intermediaries and institutions, the contributors to this
+volume analyse ‘finance in the making’, by shedding light on
+the structuring of banking and financial systems, on their
+capacity to prescribe action and control, on their modes of
+regulation and, more generally, on the process of
+financialisation.
+Contributions presented in this volume have been written by authors working within the ‘social studies of finance’ tradition, a research programme that emerged twenty years ago, with the aim of addressing a diversity of financial fieldworks and related theoretical questions. This book, therefore, sheds light on different areas that are representative of contemporary financial realities.</string>
+</resources>

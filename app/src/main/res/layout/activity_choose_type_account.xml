@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ChooseTypeAccountActivity"
+    android:background="@drawable/type_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="20dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+
+            <ImageView
+                android:id="@+id/btn_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_back" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/textView26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="Select User Type"
+            android:textColor="@color/btn_color"
+            android:textSize="28dp" />
+
+        <TextView
+            android:id="@+id/textView27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Thank for signning up, please select your user type" />
+
+        <RelativeLayout
+            android:id="@+id/student"
+            android:layout_width="wrap_content"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="70dp"
+            android:background="@drawable/student_background"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/imgstudent"
+                android:layout_width="99dp"
+                android:layout_height="82dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="249dp"
+                android:layout_marginLeft="249dp"
+                android:layout_marginTop="19dp"
+                android:layout_marginEnd="23dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginBottom="19dp"
+                app:srcCompat="@drawable/stu3" />
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="34dp"-->
+<!--                android:text="Have own ID student"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="92dp"-->
+<!--                android:layout_marginLeft="92dp"-->
+<!--                android:layout_marginEnd="107dp"-->
+<!--                android:layout_marginRight="107dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:text="Can search read and download book"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="54dp"-->
+<!--                android:text="Only NUM student can register"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="54dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="56dp"-->
+<!--                android:src="@drawable/circleorange" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="75dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="35dp"-->
+<!--                android:src="@drawable/circleblue" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="8dp"-->
+<!--                android:layout_height="8dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="95dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:src="@drawable/mixcolor" />-->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="20dp"
+                android:layout_marginEnd="325dp"
+                android:layout_marginRight="325dp"
+                android:layout_marginBottom="34dp"
+                android:text="1"
+                android:textColor="@color/white"
+                android:textSize="50dp" />
+
+            <TextView
+                android:layout_width="185dp"
+                android:layout_height="45dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:layout_marginStart="66dp"
+                android:layout_marginLeft="66dp"
+                android:layout_marginTop="42dp"
+                android:layout_marginEnd="120dp"
+                android:layout_marginRight="120dp"
+                android:layout_marginBottom="34dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="NUM Student"
+                android:textColor="@color/white"
+                android:textSize="25dp" />
+
+            <View
+                android:id="@+id/view"
+                android:layout_width="20dp"
+                android:layout_height="1dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="330dp"
+                android:layout_marginRight="330dp"
+                android:layout_marginBottom="29dp"
+                android:background="@color/white" />
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/teacher"
+            android:layout_width="wrap_content"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/teacher_background"
+            android:gravity="center">
+
+            <ImageView
+
+                android:layout_width="99dp"
+                android:layout_height="82dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="249dp"
+                android:layout_marginLeft="249dp"
+                android:layout_marginTop="19dp"
+                android:layout_marginEnd="23dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginBottom="19dp"
+                app:srcCompat="@drawable/tech" />
+            <!--            <TextView-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="91dp"-->
+            <!--                android:layout_marginLeft="91dp"-->
+            <!--                android:layout_marginEnd="108dp"-->
+            <!--                android:layout_marginRight="108dp"-->
+            <!--                android:layout_marginBottom="34dp"-->
+            <!--                android:text="Have own ID student"-->
+            <!--                android:textColor="@color/white"-->
+            <!--                android:textSize="8dp" />-->
+
+            <!--            <TextView-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="92dp"-->
+            <!--                android:layout_marginLeft="92dp"-->
+            <!--                android:layout_marginEnd="107dp"-->
+            <!--                android:layout_marginRight="107dp"-->
+            <!--                android:layout_marginBottom="15dp"-->
+            <!--                android:text="Can search read and download book"-->
+            <!--                android:textColor="@color/white"-->
+            <!--                android:textSize="8dp" />-->
+
+            <!--            <TextView-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="91dp"-->
+            <!--                android:layout_marginLeft="91dp"-->
+            <!--                android:layout_marginEnd="108dp"-->
+            <!--                android:layout_marginRight="108dp"-->
+            <!--                android:layout_marginBottom="54dp"-->
+            <!--                android:text="Only NUM student can register"-->
+            <!--                android:textColor="@color/white"-->
+            <!--                android:textSize="8dp" />-->
+
+            <!--            <ImageView-->
+            <!--                android:layout_width="10dp"-->
+            <!--                android:layout_height="10dp"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentTop="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="78dp"-->
+            <!--                android:layout_marginLeft="78dp"-->
+            <!--                android:layout_marginTop="54dp"-->
+            <!--                android:layout_marginEnd="283dp"-->
+            <!--                android:layout_marginRight="283dp"-->
+            <!--                android:layout_marginBottom="56dp"-->
+            <!--                android:src="@drawable/circleorange" />-->
+
+            <!--            <ImageView-->
+            <!--                android:layout_width="10dp"-->
+            <!--                android:layout_height="10dp"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentTop="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="78dp"-->
+            <!--                android:layout_marginLeft="78dp"-->
+            <!--                android:layout_marginTop="75dp"-->
+            <!--                android:layout_marginEnd="283dp"-->
+            <!--                android:layout_marginRight="283dp"-->
+            <!--                android:layout_marginBottom="35dp"-->
+            <!--                android:src="@drawable/circleblue" />-->
+
+            <!--            <ImageView-->
+            <!--                android:layout_width="8dp"-->
+            <!--                android:layout_height="8dp"-->
+            <!--                android:layout_alignParentStart="true"-->
+            <!--                android:layout_alignParentLeft="true"-->
+            <!--                android:layout_alignParentTop="true"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:layout_alignParentBottom="true"-->
+            <!--                android:layout_marginStart="78dp"-->
+            <!--                android:layout_marginLeft="78dp"-->
+            <!--                android:layout_marginTop="95dp"-->
+            <!--                android:layout_marginEnd="283dp"-->
+            <!--                android:layout_marginRight="283dp"-->
+            <!--                android:layout_marginBottom="15dp"-->
+            <!--                android:src="@drawable/mixcolor" />-->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="20dp"
+                android:layout_marginEnd="325dp"
+                android:layout_marginRight="325dp"
+                android:layout_marginBottom="34dp"
+                android:text="2"
+                android:textColor="@color/white"
+                android:textSize="50dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="82dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:layout_marginStart="68dp"
+                android:layout_marginLeft="68dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginEnd="122dp"
+                android:layout_marginRight="122dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Teacher or Author"
+                android:textColor="@color/white"
+                android:textSize="25dp" />
+
+            <View
+                android:id="@+id/view2"
+                android:layout_width="20dp"
+                android:layout_height="1dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="330dp"
+                android:layout_marginRight="330dp"
+                android:layout_marginBottom="29dp"
+                android:background="@color/white" />
+
+        </RelativeLayout>
+
+
+<!--        <RelativeLayout-->
+<!--            android:id="@+id/teacher"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="120dp"-->
+<!--            android:layout_gravity="center"-->
+<!--            android:layout_marginTop="30dp"-->
+<!--            android:background="@drawable/teacher_background">-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="34dp"-->
+<!--                android:text="Have own ID student"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="92dp"-->
+<!--                android:layout_marginLeft="92dp"-->
+<!--                android:layout_marginEnd="107dp"-->
+<!--                android:layout_marginRight="107dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:text="Can search read and download book"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="54dp"-->
+<!--                android:text="Only NUM student can register"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="54dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="56dp"-->
+<!--                android:src="@drawable/circleorange" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="75dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="35dp"-->
+<!--                android:src="@drawable/circleblue" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="8dp"-->
+<!--                android:layout_height="8dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="95dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:src="@drawable/mixcolor" />-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/imgteacher"-->
+<!--                android:layout_width="99dp"-->
+<!--                android:layout_height="82dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="249dp"-->
+<!--                android:layout_marginLeft="249dp"-->
+<!--                android:layout_marginTop="19dp"-->
+<!--                android:layout_marginEnd="23dp"-->
+<!--                android:layout_marginRight="20dp"-->
+<!--                android:layout_marginBottom="19dp"-->
+<!--                app:srcCompat="@drawable/tech" />-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_centerInParent="true"-->
+<!--                android:layout_marginLeft="20dp"-->
+<!--                android:layout_marginEnd="325dp"-->
+<!--                android:layout_marginRight="325dp"-->
+<!--                android:layout_marginBottom="46dp"-->
+<!--                android:text="2"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="50dp" />-->
+<!--            <View-->
+<!--                android:id="@+id/view2"-->
+<!--                android:layout_width="20dp"-->
+<!--                android:layout_height="1dp"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginEnd="328dp"-->
+<!--                android:layout_marginRight="328dp"-->
+<!--                android:layout_marginBottom="44dp"-->
+<!--                android:background="@color/white" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="201dp"-->
+<!--                android:layout_height="39dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:layout_marginStart="77dp"-->
+<!--                android:layout_marginLeft="77dp"-->
+<!--                android:layout_marginTop="14dp"-->
+<!--                android:layout_marginEnd="93dp"-->
+<!--                android:layout_marginRight="93dp"-->
+<!--                android:layout_marginBottom="67dp"-->
+<!--                android:fontFamily="sans-serif-medium"-->
+<!--                android:text="Teacher or Author"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="20dp" />-->
+<!--        </RelativeLayout>-->
+
+        <RelativeLayout
+            android:id="@+id/other"
+            android:layout_width="wrap_content"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/other_background">
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="34dp"-->
+<!--                android:text="Have own ID student"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="92dp"-->
+<!--                android:layout_marginLeft="92dp"-->
+<!--                android:layout_marginEnd="107dp"-->
+<!--                android:layout_marginRight="107dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:text="Can search read and download book"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="91dp"-->
+<!--                android:layout_marginLeft="91dp"-->
+<!--                android:layout_marginEnd="108dp"-->
+<!--                android:layout_marginRight="108dp"-->
+<!--                android:layout_marginBottom="54dp"-->
+<!--                android:text="Only NUM student can register"-->
+<!--                android:textColor="@color/white"-->
+<!--                android:textSize="8dp" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="54dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="56dp"-->
+<!--                android:src="@drawable/circleorange" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="10dp"-->
+<!--                android:layout_height="10dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="75dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="35dp"-->
+<!--                android:src="@drawable/circle_white" />-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="8dp"-->
+<!--                android:layout_height="8dp"-->
+<!--                android:layout_alignParentStart="true"-->
+<!--                android:layout_alignParentLeft="true"-->
+<!--                android:layout_alignParentTop="true"-->
+<!--                android:layout_alignParentEnd="true"-->
+<!--                android:layout_alignParentRight="true"-->
+<!--                android:layout_alignParentBottom="true"-->
+<!--                android:layout_marginStart="78dp"-->
+<!--                android:layout_marginLeft="78dp"-->
+<!--                android:layout_marginTop="95dp"-->
+<!--                android:layout_marginEnd="283dp"-->
+<!--                android:layout_marginRight="283dp"-->
+<!--                android:layout_marginBottom="15dp"-->
+<!--                android:src="@drawable/mixcolor" />-->
+            <View
+                android:id="@+id/view3"
+                android:layout_width="20dp"
+                android:layout_height="1dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="328dp"
+                android:layout_marginRight="328dp"
+                android:layout_marginBottom="34dp"
+                android:background="@color/white" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="20dp"
+                android:layout_marginEnd="323dp"
+                android:layout_marginRight="323dp"
+                android:layout_marginBottom="31dp"
+                android:text="3"
+                android:textColor="@color/white"
+                android:textSize="50dp" />
+
+            <ImageView
+                android:id="@+id/imgother"
+                android:layout_width="99dp"
+                android:layout_height="82dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="249dp"
+                android:layout_marginLeft="249dp"
+                android:layout_marginTop="19dp"
+                android:layout_marginEnd="23dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginBottom="19dp"
+                app:srcCompat="@drawable/stunum" />
+
+            <TextView
+                android:layout_width="153dp"
+                android:layout_height="41dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentRight="true"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:layout_marginStart="74dp"
+                android:layout_marginLeft="74dp"
+                android:layout_marginTop="41dp"
+                android:layout_marginEnd="144dp"
+                android:layout_marginRight="144dp"
+                android:layout_marginBottom="38dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Other"
+                android:textColor="@color/white"
+                android:textSize="25dp" />
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

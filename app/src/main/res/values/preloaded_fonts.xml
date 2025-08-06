@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/alatsi</item>
+        <item>@font/alfa_slab_one</item>
+        <item>@font/archivo_black</item>
+        <item>@font/autour_one</item>
+        <item>@font/baloo</item>
+        <item>@font/calistoga</item>
+        <item>@font/candal</item>
+        <item>@font/chela_one</item>
+        <item>@font/creepster</item>
+        <item>@font/holtwood_one_sc</item>
+    </array>
+</resources>

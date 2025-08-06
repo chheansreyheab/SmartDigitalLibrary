@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="12dp"
+    android:viewportWidth="20"
+    android:viewportHeight="12">
+  <path
+      android:pathData="M1.333,0L18.667,0A1.333,1.333 0,0 1,20 1.333L20,1.334A1.333,1.333 0,0 1,18.667 2.667L1.333,2.667A1.333,1.333 0,0 1,0 1.334L0,1.333A1.333,1.333 0,0 1,1.333 0z"
+      android:strokeWidth="1"
+      android:fillColor="#fff"
+      android:strokeColor="#00000000"/>
+  <path
+      android:pathData="M1.333,0.5L18.667,0.5A0.833,0.833 0,0 1,19.5 1.333L19.5,1.334A0.833,0.833 0,0 1,18.667 2.167L1.333,2.167A0.833,0.833 0,0 1,0.5 1.334L0.5,1.333A0.833,0.833 0,0 1,1.333 0.5z"
+      android:strokeWidth="1"
+      android:fillColor="#00000000"
+      android:strokeColor="#fff"/>
+  <path
+      android:pathData="M1.333,4.667L14.667,4.667A1.333,1.333 0,0 1,16 6L16,6.001A1.333,1.333 0,0 1,14.667 7.334L1.333,7.334A1.333,1.333 0,0 1,0 6.001L0,6A1.333,1.333 0,0 1,1.333 4.667z"
+      android:strokeWidth="1"
+      android:fillColor="#fff"
+      android:strokeColor="#00000000"/>
+  <path
+      android:pathData="M1.333,5.167L14.667,5.167A0.833,0.833 0,0 1,15.5 6L15.5,6.001A0.833,0.833 0,0 1,14.667 6.834L1.333,6.834A0.833,0.833 0,0 1,0.5 6.001L0.5,6A0.833,0.833 0,0 1,1.333 5.167z"
+      android:strokeWidth="1"
+      android:fillColor="#00000000"
+      android:strokeColor="#fff"/>
+  <path
+      android:pathData="M1.333,9.333L9.334,9.333A1.333,1.333 0,0 1,10.667 10.666L10.667,10.667A1.333,1.333 0,0 1,9.334 12L1.333,12A1.333,1.333 0,0 1,0 10.667L0,10.666A1.333,1.333 0,0 1,1.333 9.333z"
+      android:strokeWidth="1"
+      android:fillColor="#fff"
+      android:strokeColor="#00000000"/>
+  <path
+      android:pathData="M1.333,9.833L9.334,9.833A0.833,0.833 0,0 1,10.167 10.666L10.167,10.667A0.833,0.833 0,0 1,9.334 11.5L1.333,11.5A0.833,0.833 0,0 1,0.5 10.667L0.5,10.666A0.833,0.833 0,0 1,1.333 9.833z"
+      android:strokeWidth="1"
+      android:fillColor="#00000000"
+      android:strokeColor="#fff"/>
+</vector>

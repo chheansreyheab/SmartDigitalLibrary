@@ -1,0 +1,783 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Major.FinanceBanking">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:padding="20dp"
+            android:background="@color/bg_color">
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="25dp"
+                android:src="@drawable/ic_arrow_back"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:fontFamily="sans-serif-medium"
+                android:text="Finance and Banking"
+                android:textColor="@color/white"
+                android:textSize="22dp" />
+        </RelativeLayout>
+        <EditText
+            android:id="@+id/url_search"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:hint="Title / Author"
+            android:background="@drawable/backgound_major"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="20dp"
+            android:paddingLeft="20dp"
+            android:drawableRight="@drawable/ic_search"
+            android:paddingRight="20dp"/>
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Explore Book"
+                    android:textColor="@color/black"
+                    android:textSize="17dp"
+                    android:textStyle="bold"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="20dp"/>
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="170dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp">
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/it_book1"
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it12" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Information Sys.."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Bern Caraten..."
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:id="@+id/it_book"
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it2" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="HBR Guide to..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="135dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+                            <TextView
+                                android:layout_width="78dp"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="11dp"
+                                android:layout_marginEnd="21dp"
+                                android:layout_marginBottom="18dp"
+                                android:text="$10.00"
+                                android:textColor="@color/buy"
+                                android:textSize="10dp"
+                                android:textStyle="italic|bold" />
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it3" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="On innovation"
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it5" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="C++ Programm..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/tsm" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Secret Journey...."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="170dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp">
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/it_book2"
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it6" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Information Sys.."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Bern Caraten..."
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it7" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="HBR Guide to..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it8" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="On innovation"
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it9" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="C++ Programm..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/tsm" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Secret Journey...."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="20dp"
+                    android:text="Most Search"
+                    android:textColor="@color/black"
+                    android:textSize="17dp"
+                    android:textStyle="bold" />
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="170dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp">
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:id="@+id/it_book3"
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it10" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Information Sys.."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Bern Caraten..."
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it11" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="HBR Guide to..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it2" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="On innovation"
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/it3" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="C++ Programm..."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+                        <RelativeLayout
+                            android:layout_width="110dp"
+                            android:layout_height="180dp">
+
+                            <ImageView
+                                android:layout_width="110dp"
+                                android:layout_height="115dp"
+                                android:src="@drawable/tsm" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="16dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="9dp"
+                                android:layout_marginTop="119dp"
+                                android:layout_marginEnd="11dp"
+                                android:layout_marginBottom="45dp"
+                                android:text="Secret Journey...."
+                                android:textColor="@color/black"
+                                android:textStyle="bold"
+                                android:textSize="11dp" />
+
+                            <TextView
+                                android:layout_width="90dp"
+                                android:layout_height="15dp"
+                                android:layout_alignParentStart="true"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_alignParentBottom="true"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="138dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginBottom="28dp"
+                                android:text="By Kathleen Scherf"
+                                android:textSize="10dp"
+                                android:textColor="@color/red"
+                                android:textStyle="italic"/>
+
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

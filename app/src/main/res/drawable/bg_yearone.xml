@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+<!--    <stroke-->
+<!--        android:color="@color/black"-->
+<!--        android:width="1dp"-->
+<!--        />-->
+    <solid
+        android:color="@color/bg_circle"
+        />
+    <size android:height="80dp" android:width="80dp"></size>
+    <corners
+        android:radius="40dp"
+        />
+
+</shape>

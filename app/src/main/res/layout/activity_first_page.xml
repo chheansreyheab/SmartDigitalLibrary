@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/firstpage"
+    tools:context=".FirstPage">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn_signin"
+            android:layout_width="219dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="540dp"
+            android:background="@drawable/btn_gradient"
+            android:foregroundGravity="center"
+            android:gravity="center"
+            android:text="Sign in"
+            android:textColor="#673AB7"
+            app:backgroundTint="#C2D3FB" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginStart="98dp"
+            android:layout_marginLeft="98dp"
+            android:layout_marginTop="22dp"
+            android:fontFamily="sans-serif"
+            android:text="Don't have an account ?"
+            android:textColor="#FFFFFF"
+            android:textColorHighlight="#FFFFFF"
+            android:textSize="15dp" />
+
+        <TextView
+            android:id="@+id/sign_up"
+            android:layout_width="59dp"
+            android:layout_height="37dp"
+            android:layout_marginStart="270dp"
+            android:layout_marginLeft="270dp"
+            android:layout_marginTop="-33dp"
+            android:fontFamily="sans-serif-black"
+            android:text="Sign Up"
+            android:textColor="#FFFFFF"
+            android:textSize="15dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

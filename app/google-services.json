@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "112422357433",
+    "firebase_url": "https://fir-connection-1cfd7-default-rtdb.firebaseio.com",
+    "project_id": "fir-connection-1cfd7",
+    "storage_bucket": "fir-connection-1cfd7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112422357433:android:a50c9da02b9e7e3d1f0e68",
+        "android_client_info": {
+          "package_name": "com.example.smartdigitallibraryapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "112422357433-osfo9sbjssllat577m52q1si68m14c5l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smartdigitallibraryapplication",
+            "certificate_hash": "9206aa1ad668e71d1a89b0cfbac39ef6e3a35a8b"
+          }
+        },
+        {
+          "client_id": "112422357433-p8el8n3rf0srm2us8g3iv87hu2g8ubc3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlWASgTyW8ZB727MRIu0Wq7X-ertw8Zlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "112422357433-p8el8n3rf0srm2us8g3iv87hu2g8ubc3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

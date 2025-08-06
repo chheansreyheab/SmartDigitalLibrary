@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".HomeFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <FrameLayout
+        android:id="@+id/frame_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNavigationView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
+
+
+        <LinearLayout
+            android:layout_width="413dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="-2dp"
+            tools:layout_editor_absoluteY="-5dp">
+
+            <!--                <RelativeLayout-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="75dp"-->
+            <!--                    android:padding="20dp">-->
+
+            <!--&lt;!&ndash;                    <ImageView&ndash;&gt;-->
+            <!--&lt;!&ndash;                        android:id="@+id/menu_bar"&ndash;&gt;-->
+            <!--&lt;!&ndash;                        android:layout_width="30dp"&ndash;&gt;-->
+            <!--&lt;!&ndash;                        android:layout_height="30dp"&ndash;&gt;-->
+            <!--&lt;!&ndash;                        android:src="@drawable/ic_menu" />&ndash;&gt;-->
+
+            <!--                    <ImageView-->
+            <!--                        android:layout_width="127dp"-->
+            <!--                        android:layout_height="80dp"-->
+            <!--                        android:layout_centerInParent="true"-->
+            <!--                        android:src="@drawable/num_logo" />-->
+
+            <!--                    <ImageView-->
+            <!--                        android:layout_width="35dp"-->
+            <!--                        android:layout_height="35dp"-->
+            <!--                        android:layout_alignParentRight="true"-->
+            <!--                        android:src="@drawable/ic_search" />-->
+            <!--                </RelativeLayout>-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@+id/textView2"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="10dp"-->
+            <!--                    android:fontFamily="sans-serif-medium"-->
+            <!--                    android:gravity="center"-->
+            <!--                    android:text="Smart Digital Library"-->
+            <!--                    android:textColor="@color/black"-->
+            <!--                    android:textSize="20dp"-->
+            <!--                    android:textStyle="bold" />-->
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <com.denzcoskun.imageslider.ImageSlider
+                        android:id="@+id/image_slider"
+                        android:layout_width="match_parent"
+                        android:layout_height="142dp"
+                        android:scaleType="centerCrop"
+                        app:auto_cycle="true"
+                        app:delay="5"
+                        app:error_image="@drawable/background_grey"
+                        app:placeholder="@drawable/background_grey" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentTop="true"
+                            android:layout_centerInParent="true"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="20dp"
+                            android:orientation="horizontal">
+
+                            <RelativeLayout
+                                android:id="@+id/first_year"
+                                android:layout_width="80dp"
+                                android:layout_height="120dp">
+
+                                <ImageView
+                                    android:id="@+id/img_yea1"
+                                    android:layout_width="80dp"
+                                    android:layout_height="90dp"
+                                    app:srcCompat="@drawable/year1" />
+
+                                <TextView
+                                    android:layout_width="75dp"
+                                    android:layout_height="31dp"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_alignParentRight="true"
+                                    android:layout_alignParentBottom="true"
+                                    android:gravity="center"
+                                    android:text="Freshman"
+                                    android:textColor="@color/black" />
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/second_year"
+                                android:layout_width="80dp"
+                                android:layout_height="120dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginLeft="10dp">
+
+                                <ImageView
+                                    android:id="@+id/img_year2"
+                                    android:layout_width="80dp"
+                                    android:layout_height="90dp"
+                                    app:srcCompat="@drawable/year2" />
+
+                                <TextView
+                                    android:layout_width="75dp"
+                                    android:layout_height="31dp"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_alignParentRight="true"
+                                    android:layout_alignParentBottom="true"
+                                    android:gravity="center"
+                                    android:text="Sophomore"
+                                    android:textColor="@color/black" />
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/third_year"
+                                android:layout_width="80dp"
+                                android:layout_height="120dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginLeft="10dp">
+
+                                <ImageView
+                                    android:id="@+id/img_year3"
+                                    android:layout_width="80dp"
+                                    android:layout_height="90dp"
+                                    app:srcCompat="@drawable/year3" />
+
+                                <TextView
+                                    android:layout_width="75dp"
+                                    android:layout_height="31dp"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_alignParentRight="true"
+                                    android:layout_alignParentBottom="true"
+                                    android:gravity="center"
+                                    android:text="Junior"
+                                    android:textColor="@color/black" />
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/fourth_year"
+                                android:layout_width="80dp"
+                                android:layout_height="120dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginLeft="10dp">
+
+                                <ImageView
+                                    android:id="@+id/img_year4"
+                                    android:layout_width="80dp"
+                                    android:layout_height="90dp"
+                                    app:srcCompat="@drawable/year4" />
+
+                                <TextView
+                                    android:layout_width="75dp"
+                                    android:layout_height="31dp"
+                                    android:layout_alignParentStart="true"
+                                    android:layout_alignParentLeft="true"
+                                    android:layout_alignParentEnd="true"
+                                    android:layout_alignParentRight="true"
+                                    android:layout_alignParentBottom="true"
+                                    android:gravity="center"
+                                    android:text="Senior"
+                                    android:textColor="@color/black" />
+                            </RelativeLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="Recommendation"
+                            android:textColor="@color/black"
+                            android:textSize="16dp" />
+
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="15dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    >
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/java"/>
+
+                                    <TextView
+                                        android:id="@+id/txt_js"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Java Script"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/html" />
+
+                                    <TextView
+                                        android:id="@+id/txt_html"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="HTML and CSS"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/c_plus_plus" />
+
+                                    <TextView
+                                        android:id="@+id/txt_c_plus_plus"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="C++ Programming"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/c" />
+
+                                    <TextView
+                                        android:id="@+id/txt_c"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="C Programming"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/python_mysql" />
+
+                                    <TextView
+                                        android:id="@+id/txt_php"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="PHP MySQL"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+                            </LinearLayout>
+
+                        </HorizontalScrollView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="Most Read"
+                            android:textColor="@color/black"
+                            android:textSize="16dp" />
+
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="15dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    >
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/com_net"/>
+
+                                    <TextView
+                                        android:id="@+id/txt_com_net"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Networking"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/sql" />
+
+                                    <TextView
+                                        android:id="@+id/txt_sql"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="SQL"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/c2" />
+
+                                    <TextView
+                                        android:id="@+id/txt_c2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="C Programming"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/tourism1" />
+
+                                    <TextView
+                                        android:id="@+id/txt_tourism1"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Tourism"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/tourism2" />
+
+                                    <TextView
+                                        android:id="@+id/txt_tourism2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Tourism"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+                            </LinearLayout>
+
+                        </HorizontalScrollView>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="sans-serif-black"
+                            android:text="Last Read"
+                            android:textColor="@color/black"
+                            android:textSize="16dp" />
+
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="150dp"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="15dp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:orientation="horizontal">
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    >
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/python"/>
+
+                                    <TextView
+                                        android:id="@+id/txt_python"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Python"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/c" />
+
+                                    <TextView
+                                        android:id="@+id/txt_last2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="C Programming"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/html" />
+
+                                    <TextView
+                                        android:id="@+id/txt_last3"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="HTML"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/java" />
+
+                                    <TextView
+                                        android:id="@+id/txt_last4"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Java Script"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="150dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="110dp"
+                                        android:layout_height="115dp"
+                                        android:src="@drawable/com_net" />
+
+                                    <TextView
+                                        android:id="@+id/txt_last5"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_alignParentBottom="true"
+                                        android:layout_centerInParent="true"
+                                        android:text="Networking"
+                                        android:textColor="@color/black" />
+
+
+                                </RelativeLayout>
+                            </LinearLayout>
+
+                        </HorizontalScrollView>
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

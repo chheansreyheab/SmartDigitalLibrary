@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Library"
+    android:background="@color/bg_color">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+
+        app:layout_constraintBottom_toTopOf="@+id/bottomNavigationView"
+
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            tools:layout_editor_absoluteX="-33dp"
+            android:paddingLeft="20dp"
+            android:background="#393A75">
+
+            <ImageView
+                android:id="@+id/btn_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_arrow_back" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Library"
+                android:textColor="@color/white"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_centerInParent="true"/>
+        </RelativeLayout>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/search_shape"
+            android:drawableLeft="@drawable/search_icon"
+            android:drawablePadding="5dp"
+            android:hint="What would like to read?"
+            android:paddingLeft="10dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/bodercolor" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:text="New Collection"
+            android:textColor="@color/white"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <RelativeLayout
+                    android:id="@+id/pdf2"
+                    android:layout_width="130dp"
+                    android:layout_height="150dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/bsn1" />
+
+                    <TextView
+                        android:layout_width="88dp"
+                        android:layout_height="16dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginTop="119dp"
+                        android:layout_marginEnd="25dp"
+                        android:layout_marginBottom="16dp"
+                        android:text="The Power of Habit"
+                        android:textColor="#E8AA42"
+                        android:textSize="10dp"
+                        android:textStyle="italic" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="91dp"
+                        android:layout_marginEnd="51dp"
+                        android:layout_marginBottom="38dp"
+                        android:text="Business"
+                        android:textColor="#FEB139"
+                        android:textSize="13dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/pdf3"
+                    android:layout_width="130dp"
+                    android:layout_height="150dp"
+                    android:layout_marginLeft="20dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/research1" />
+                    <TextView
+                        android:layout_width="88dp"
+                        android:layout_height="16dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginTop="119dp"
+                        android:layout_marginEnd="25dp"
+                        android:layout_marginBottom="16dp"
+                        android:text="Research Method"
+                        android:textColor="#7D9D9C"
+                        android:textSize="10dp"
+                        android:textStyle="italic" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="91dp"
+                        android:layout_marginEnd="51dp"
+                        android:layout_marginBottom="38dp"
+                        android:text="Business"
+                        android:textColor="#377D71"
+                        android:textSize="13dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/pdf4"
+                    android:layout_width="130dp"
+                    android:layout_height="150dp"
+                    android:layout_marginLeft="20dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/network" />
+                    <TextView
+                        android:layout_width="88dp"
+                        android:layout_height="16dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginTop="119dp"
+                        android:layout_marginEnd="25dp"
+                        android:layout_marginBottom="16dp"
+                        android:text="The Power of Habit"
+                        android:textColor="#AEDBCE"
+                        android:textSize="10dp"
+                        android:textStyle="italic" />
+
+                    <TextView
+                        android:layout_width="79dp"
+                        android:layout_height="19dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="91dp"
+                        android:layout_marginEnd="33dp"
+                        android:layout_marginBottom="40dp"
+                        android:text="Leadership"
+                        android:textColor="#94B49F"
+                        android:textSize="13dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="130dp"
+                    android:layout_height="150dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/bussiness" />
+                    <TextView
+                        android:layout_width="88dp"
+                        android:layout_height="16dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginTop="119dp"
+                        android:layout_marginEnd="25dp"
+                        android:layout_marginBottom="16dp"
+                        android:text="The Power of Habit"
+                        android:textColor="#E8AA42"
+                        android:textSize="10dp"
+                        android:textStyle="italic" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="91dp"
+                        android:layout_marginEnd="51dp"
+                        android:layout_marginBottom="38dp"
+                        android:text="Business"
+                        android:textColor="#FEB139"
+                        android:textSize="13dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_allBooks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All Books"
+                    android:textColor="@color/white"
+                    android:textSize="17dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txt_IT"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="IT"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_Accounting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Accounting"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_Business"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Business Economics"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/English"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="English"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_Entrepreneurship"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Entrepreneurship"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_FinanceandBanking"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Finance and Banking"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_FinanceandMarketing"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Finance and Security Marketing"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_law"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Law"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_management"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Management"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+                <TextView
+                    android:id="@+id/txt_Tourism"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Tourism"
+                    android:textColor="@color/white"
+                    android:textSize="17dp" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+
+            <View
+                android:id="@+id/view6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_view_library"></View>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/img_acc1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="20dp"
+                            android:src="@drawable/accounting1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_acc1"
+                            android:layout_alignBottom="@+id/img_acc1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="55dp"
+                            android:layout_marginBottom="92dp"
+                            android:layout_toEndOf="@+id/img_acc1"
+                            android:text="Accounting"
+                            android:textColor="@color/black"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_acc1"
+                            android:layout_alignBottom="@+id/img_acc1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="38dp"
+                            android:layout_marginEnd="29dp"
+                            android:layout_marginBottom="57dp"
+                            android:layout_toEndOf="@+id/img_acc1"
+                            android:text="Online Accounting Software"
+                            android:textColor="@color/bg_color"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="48dp"
+                            android:layout_alignBottom="@+id/img_acc1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginEnd="107dp"
+                            android:layout_marginBottom="-4dp"
+                            android:layout_toEndOf="@+id/img_acc1"
+                            android:text="Jennifer Kyrnin Julie C. Meloni"
+                            android:textColor="@color/bg_color"
+                            android:textSize="14dp"
+                            android:textStyle="italic" />
+
+                        <ImageView
+                            android:layout_width="34dp"
+                            android:layout_height="35dp"
+                            android:layout_alignTop="@+id/img_acc1"
+                            android:layout_alignBottom="@+id/img_acc1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="39dp"
+                            android:layout_marginEnd="13dp"
+                            android:layout_marginBottom="44dp"
+                            android:src="@drawable/ic_next" />
+                    </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/color_grey" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/img_html"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="20dp"
+                            android:src="@drawable/all1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_html"
+                            android:layout_alignBottom="@+id/img_html"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="55dp"
+                            android:layout_marginBottom="92dp"
+                            android:layout_toEndOf="@+id/img_html"
+                            android:text="Information Technology"
+                            android:textColor="@color/black"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_html"
+                            android:layout_alignBottom="@+id/img_html"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="38dp"
+                            android:layout_marginEnd="29dp"
+                            android:layout_marginBottom="57dp"
+                            android:layout_toEndOf="@+id/img_html"
+                            android:text="HTML CSS and JavaScript"
+                            android:textColor="@color/bg_color"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="48dp"
+                            android:layout_alignBottom="@+id/img_html"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginEnd="107dp"
+                            android:layout_marginBottom="-4dp"
+                            android:layout_toEndOf="@+id/img_html"
+                            android:text="Jennifer Kyrnin Julie C. Meloni"
+                            android:textColor="@color/bg_color"
+                            android:textSize="14dp"
+                            android:textStyle="italic" />
+
+                        <ImageView
+                            android:layout_width="34dp"
+                            android:layout_height="35dp"
+                            android:layout_alignTop="@+id/img_html"
+                            android:layout_alignBottom="@+id/img_html"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="39dp"
+                            android:layout_marginEnd="13dp"
+                            android:layout_marginBottom="44dp"
+                            android:src="@drawable/ic_next" />
+                    </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/color_grey" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/img_html1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="20dp"
+                            android:src="@drawable/all2" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_html1"
+                            android:layout_alignBottom="@+id/img_html1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="55dp"
+                            android:layout_marginBottom="92dp"
+                            android:layout_toEndOf="@+id/img_html1"
+                            android:text="Information Technology"
+                            android:textColor="@color/black"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_html1"
+                            android:layout_alignBottom="@+id/img_html1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="38dp"
+                            android:layout_marginEnd="29dp"
+                            android:layout_marginBottom="57dp"
+                            android:layout_toEndOf="@+id/img_html1"
+                            android:text="HTML CSS and JavaScript"
+                            android:textColor="@color/bg_color"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="48dp"
+                            android:layout_alignBottom="@+id/img_html1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginEnd="107dp"
+                            android:layout_marginBottom="-4dp"
+                            android:layout_toEndOf="@+id/img_html1"
+                            android:text="Jennifer Kyrnin Julie C. Meloni"
+                            android:textColor="@color/bg_color"
+                            android:textSize="14dp"
+                            android:textStyle="italic" />
+
+                        <ImageView
+                            android:layout_width="34dp"
+                            android:layout_height="35dp"
+                            android:layout_alignTop="@+id/img_html1"
+                            android:layout_alignBottom="@+id/img_html1"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="39dp"
+                            android:layout_marginEnd="13dp"
+                            android:layout_marginBottom="44dp"
+                            android:src="@drawable/ic_next" />
+                    </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/color_grey" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/img_htm3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="20dp"
+                            android:src="@drawable/all1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_htm3"
+                            android:layout_alignBottom="@+id/img_htm3"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="55dp"
+                            android:layout_marginBottom="92dp"
+                            android:layout_toEndOf="@+id/img_htm3"
+                            android:text="Information Technology"
+                            android:textColor="@color/black"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_htm3"
+                            android:layout_alignBottom="@+id/img_htm3"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="38dp"
+                            android:layout_marginEnd="29dp"
+                            android:layout_marginBottom="57dp"
+                            android:layout_toEndOf="@+id/img_htm3"
+                            android:text="HTML CSS and JavaScript"
+                            android:textColor="@color/bg_color"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="48dp"
+                            android:layout_alignBottom="@+id/img_htm3"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginEnd="107dp"
+                            android:layout_marginBottom="-4dp"
+                            android:layout_toEndOf="@+id/img_htm3"
+                            android:text="Jennifer Kyrnin Julie C. Meloni"
+                            android:textColor="@color/bg_color"
+                            android:textSize="14dp"
+                            android:textStyle="italic" />
+
+                        <ImageView
+                            android:layout_width="34dp"
+                            android:layout_height="35dp"
+                            android:layout_alignTop="@+id/img_htm3"
+                            android:layout_alignBottom="@+id/img_htm3"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="39dp"
+                            android:layout_marginEnd="13dp"
+                            android:layout_marginBottom="44dp"
+                            android:src="@drawable/ic_next" />
+                    </RelativeLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@color/color_grey" />
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/img_it4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="20dp"
+                            android:src="@drawable/accounting4" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_it4"
+                            android:layout_alignBottom="@+id/img_it4"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="55dp"
+                            android:layout_marginBottom="92dp"
+                            android:layout_toEndOf="@+id/img_it4"
+                            android:text="Accounting"
+                            android:textColor="@color/black"
+                            android:textSize="14dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignTop="@+id/img_it4"
+                            android:layout_alignBottom="@+id/img_it4"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginTop="38dp"
+                            android:layout_marginEnd="29dp"
+                            android:layout_marginBottom="57dp"
+                            android:layout_toEndOf="@+id/img_it4"
+                            android:text="Quickbooks"
+                            android:textColor="@color/bg_color"
+                            android:textSize="16dp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="48dp"
+                            android:layout_alignBottom="@+id/img_it4"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginStart="20dp"
+                            android:layout_marginEnd="107dp"
+                            android:layout_marginBottom="-4dp"
+                            android:layout_toEndOf="@+id/img_it4"
+                            android:text="Jennifer Kyrnin Julie C. Meloni"
+                            android:textColor="@color/bg_color"
+                            android:textSize="14dp"
+                            android:textStyle="italic" />
+
+                        <ImageView
+                            android:layout_width="34dp"
+                            android:layout_height="35dp"
+                            android:layout_alignTop="@+id/img_it4"
+                            android:layout_alignBottom="@+id/img_it4"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="39dp"
+                            android:layout_marginEnd="13dp"
+                            android:layout_marginBottom="44dp"
+                            android:src="@drawable/ic_next" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </ScrollView>
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        app:itemBackground="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/frame_layout"
+        app:menu="@menu/bottom_nav_bar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
